@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Código Psicológico | Domine a Mente Humana</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --canvas: #050505;
+            --surface: #0a0a0a;
+            --accent: #D4AF37;
+            --accent-bright: #FFD700;
+            --text-main: #FFFFFF;
+            --text-muted: #A1A1AA;
+            --border: rgba(212, 175, 55, 0.2);
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--canvas);
+            color: var(--text-main);
+            scroll-behavior: smooth;
+        }
+        .font-display {
+            font-family: 'Cinzel', serif;
+        }
+        .gold-text {
+            background: linear-gradient(to right, #BF953F, #FCF6BA, #B38728, #FBF5B7, #AA771C);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .gold-border {
+            border: 1px solid transparent;
+            background: linear-gradient(var(--surface), var(--surface)) padding-box,
+                        linear-gradient(to right, #BF953F, #FCF6BA, #AA771C) border-box;
+        }
+        .gold-btn {
+            background: linear-gradient(to right, #BF953F, #FCF6BA, #AA771C);
+            transition: all 0.3s ease;
+        }
+        .gold-btn:hover {
+            filter: brightness(1.2);
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(212, 175, 55, 0.3);
+        }
+        .hero-glow {
+            position: absolute;
+            width: 60vw;
+            height: 60vw;
+            background: radial-gradient(circle, rgba(212, 175, 55, 0.08) 0%, rgba(0,0,0,0) 70%);
+            pointer-events: none;
+            z-index: 0;
+        }
+        .card-hover {
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            border: 1px solid var(--border);
+        }
+        .card-hover:hover {
+            border-color: var(--accent);
+            background: rgba(212, 175, 55, 0.05);
+            transform: translateY(-5px);
+        }
+        .btn-pulse {
+            animation: pulse-gold 2s infinite;
+        }
+        @keyframes pulse-gold {
+            0% { box-shadow: 0 0 0 0 rgba(212, 175, 55, 0.4); }
+            70% { box-shadow: 0 0 0 15px rgba(212, 175, 55, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(212, 175, 55, 0); }
+        }
+        .noise {
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: url('https://grainy-gradients.vercel.app/noise.svg');
+            opacity: 0.05;
+            pointer-events: none;
+            z-index: 50;
+        }
+    </style>
+</head>
+<body class="antialiased">
+    <div class="noise"></div>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex flex-col items-center justify-center px-6 py-20 text-center overflow-hidden">
+        <div class="hero-glow -top-1/4 -left-1/4"></div>
+        <div class="hero-glow -bottom-1/4 -right-1/4"></div>
+
+        <div class="relative z-10 max-w-5xl">
+            <div class="flex justify-center mb-8">
+                <span class="px-4 py-1 text-[10px] font-bold tracking-[0.3em] uppercase border border-yellow-600/50 text-yellow-500 rounded-sm bg-yellow-500/5">
+                    Protocolo de Influência Avançada
+                </span>
+            </div>
+            
+            <h1 class="font-display text-5xl md:text-7xl lg:text-8xl font-black leading-tight mb-8 tracking-tight">
+                PARE DE SER O <br>
+                <span class="gold-text">PEÃO DO JOGO</span>
+            </h1>
+            
+            <p class="text-zinc-400 text-lg md:text-2xl mb-12 max-w-3xl mx-auto font-light leading-relaxed">
+                Acesse a engenharia reversa do comportamento humano. Scripts de persuasão e gatilhos de poder para quem não aceita ser coadjuvante.
+            </p>
+            
+            <!-- High-End Mockup -->
+            <div class="relative mx-auto max-w-lg mb-16 group">
+                <div class="absolute -inset-4 bg-yellow-500/10 blur-3xl rounded-full opacity-0 group-hover:opacity-100 transition duration-1000"></div>
+                <div class="relative gold-border rounded-2xl p-3 bg-zinc-900/50 backdrop-blur-sm shadow-2xl">
+                    <img src="capa.png" alt="O CÓDIGO — Manual da Persuasão" class="w-full rounded-xl border border-white/5">
+                </div>
+            </div>
+
+            <a href="#oferta" class="btn-pulse gold-btn text-black font-extrabold px-10 py-5 rounded-sm text-lg uppercase tracking-widest transition-all inline-flex items-center gap-3">
+                Reivindicar Acesso <i data-lucide="chevron-right" class="w-5 h-5"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- Authority Section -->
+    <section class="py-32 px-6 bg-zinc-950 relative border-y border-white/5">
+        <div class="max-w-4xl mx-auto">
+            <div class="text-center mb-20">
+                <h2 class="font-display text-3xl md:text-5xl font-bold mb-6">A Anatomia da <span class="gold-text">Manipulação</span></h2>
+                <p class="text-zinc-500 max-w-2xl mx-auto">O mundo é dividido entre quem segue as regras e quem as escreve. A diferença está no controle da percepção.</p>
+            </div>
+
+            <div class="grid gap-8">
+                <div class="card-hover p-8 rounded-xl flex gap-6 items-center">
+                    <div class="w-14 h-14 shrink-0 flex items-center justify-center rounded-lg bg-yellow-500/10 text-yellow-500">
+                        <i data-lucide="eye" class="w-7 h-7"></i>
+                    </div>
+                    <div>
+                        <h4 class="text-xl font-bold mb-1">Leitura de Intenções</h4>
+                        <p class="text-zinc-400 font-light">Identifique mentiras e desejos ocultos através de microexpressões imperceptíveis para o leigo.</p>
+                    </div>
+                </div>
+                <div class="card-hover p-8 rounded-xl flex gap-6 items-center">
+                    <div class="w-14 h-14 shrink-0 flex items-center justify-center rounded-lg bg-yellow-500/10 text-yellow-500">
+                        <i data-lucide="message-circle" class="w-7 h-7"></i>
+                    </div>
+                    <div>
+                        <h4 class="text-xl font-bold mb-1">Scripts de Dominância</h4>
+                        <p class="text-zinc-400 font-light">Frases exatas para desarmar argumentos, retomar o controle e impor respeito imediato.</p>
+                    </div>
+                </div>
+                <div class="card-hover p-8 rounded-xl flex gap-6 items-center">
+                    <div class="w-14 h-14 shrink-0 flex items-center justify-center rounded-lg bg-yellow-500/10 text-yellow-500">
+                        <i data-lucide="zap" class="w-7 h-7"></i>
+                    </div>
+                    <div>
+                        <h4 class="text-xl font-bold mb-1">Gatilhos de Autoridade</h4>
+                        <p class="text-zinc-400 font-light">Técnicas de posicionamento corporal e vocal que forçam o cérebro alheio a te obedecer.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="oferta" class="py-32 px-6 relative overflow-hidden">
+        <div class="hero-glow top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 opacity-50"></div>
+        
+        <div class="max-w-5xl mx-auto">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                
+                <!-- Main Offer -->
+                <div class="gold-border p-10 rounded-3xl bg-zinc-900/40 backdrop-blur-md relative">
+                    <div class="absolute -top-4 left-10 bg-yellow-600 text-black text-[10px] font-black px-3 py-1 rounded-sm uppercase tracking-tighter">
+                        Acesso Individual
+                    </div>
+                    <h3 class="font-display text-3xl font-bold mb-4">Manual da Persuasão Sombria</h3>
+                    <p class="text-zinc-400 mb-8 font-light">O guia definitivo com os códigos de influência para quem busca resultados imediatos.</p>
+                    
+                    <div class="flex items-baseline gap-3 mb-10">
+                        <span class="text-zinc-600 line-through text-xl">R$ 97,00</span>
+                        <span class="text-6xl font-black gold-text">R$ 9,90</span>
+                    </div>
+
+                    <a href="https://pay.cakto.com.br/6tmnera_1471993" class="gold-btn text-black font-black px-8 py-5 rounded-sm text-lg uppercase tracking-widest w-full text-center block">
+                        Obter Acesso Agora
+                    </a>
+                    <p class="text-zinc-500 text-xs mt-3 text-center">Pagamento único • Acesso imediato • Garantia de 7 dias</p>
+                </div>
+
+                <!-- Combo Offer -->
+                <div class="p-10 rounded-3xl bg-white text-black relative overflow-hidden group">
+                    <div class="absolute top-0 right-0 p-4">
+                        <i data-lucide="crown" class="w-12 h-12 text-yellow-600 opacity-20 group-hover:rotate-12 transition-transform"></i>
+                    </div>
+                    <h3 class="font-display text-3xl font-bold mb-4">Arsenal de Dominação</h3>
+                    <p class="text-zinc-600 mb-8 font-medium">O pacote completo para quem não quer deixar nada ao acaso. A escolha dos mestres.</p>
+                    
+                    <ul class="space-y-4 mb-10">
+                        <li class="flex items-center gap-3 font-semibold">
+                            <i data-lucide="check-circle-2" class="w-5 h-5 text-yellow-600"></i> Manual da Persuasão Sombria
+                        </li>
+                        <li class="flex items-center gap-3 font-semibold">
+                            <i data-lucide="check-circle-2" class="w-5 h-5 text-yellow-600"></i> Guia de Linguagem Corporal
+                        </li>
+                        <li class="flex items-center gap-3 font-semibold">
+                            <i data-lucide="check-circle-2" class="w-5 h-5 text-yellow-600"></i> Pack de Prompts de IA (Consultor)
+                        </li>
+                    </ul>
+
+                    <div class="flex items-baseline gap-3 mb-10">
+                        <span class="text-zinc-400 line-through text-xl">R$ 197,00</span>
+                        <span class="text-6xl font-black">R$ 19,90</span>
+                    </div>
+
+                    <a href="https://pay.cakto.com.br/6tmnera_1471993" class="bg-black text-white font-black px-8 py-5 rounded-sm text-lg uppercase tracking-widest w-full text-center block hover:bg-zinc-800 transition-colors">
+                        Quero o Combo Completo
+                    </a>
+                    <p class="text-zinc-500 text-xs mt-3 text-center">Selecione o Combo Completo na tela de pagamento (+R$ 10,00)</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Guarantee + FAQ -->
+    <section class="py-24 px-6 bg-zinc-950 border-t border-white/5">
+        <div class="max-w-4xl mx-auto">
+            <div class="card-hover p-8 rounded-xl flex gap-6 items-center mb-16">
+                <div class="w-14 h-14 shrink-0 flex items-center justify-center rounded-lg bg-yellow-500/10 text-yellow-500">
+                    <i data-lucide="shield-check" class="w-7 h-7"></i>
+                </div>
+                <div>
+                    <h4 class="text-xl font-bold mb-1">Garantia incondicional de 7 dias</h4>
+                    <p class="text-zinc-400 font-light">Se não for para você, basta pedir o reembolso em até 7 dias e devolvemos 100% do valor. Sem perguntas.</p>
+                </div>
+            </div>
+            <h2 class="font-display text-3xl md:text-4xl font-bold mb-10 text-center">Perguntas <span class="gold-text">Frequentes</span></h2>
+            <div class="grid gap-6">
+                <div class="card-hover p-6 rounded-xl"><h4 class="font-bold mb-2">Como recebo o acesso?</h4><p class="text-zinc-400 font-light">Imediatamente após o pagamento, você recebe o acesso à área de membros com o manual completo em PDF, para ler no celular ou computador.</p></div>
+                <div class="card-hover p-6 rounded-xl"><h4 class="font-bold mb-2">O que vem no Combo Completo?</h4><p class="text-zinc-400 font-light">Além do manual principal: o Guia de Linguagem Corporal, o Manual de Defesa em Conversas e o Pack de Prompts de IA (seu consultor particular). Você adiciona o combo na tela de pagamento por +R$ 10,00.</p></div>
+                <div class="card-hover p-6 rounded-xl"><h4 class="font-bold mb-2">Preciso de experiência prévia?</h4><p class="text-zinc-400 font-light">Não. O material foi feito para leitura direta: cada truque vem com o sinal que o entrega e como se defender dele.</p></div>
+                <div class="card-hover p-6 rounded-xl"><h4 class="font-bold mb-2">E se eu não gostar?</h4><p class="text-zinc-400 font-light">Você tem 7 dias de garantia incondicional. Um e-mail e o reembolso é feito.</p></div>
+            </div>
+            <div class="text-center mt-16">
+                <a href="https://pay.cakto.com.br/6tmnera_1471993" class="btn-pulse gold-btn text-black font-extrabold px-10 py-5 rounded-sm text-lg uppercase tracking-widest inline-flex items-center gap-3">Reivindicar Acesso <i data-lucide="chevron-right" class="w-5 h-5"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-20 px-6 text-center border-t border-white/5 bg-zinc-950">
+        <div class="max-w-4xl mx-auto">
+            <div class="flex justify-center gap-8 mb-10 text-zinc-500">
+                <div class="flex items-center gap-2 text-[10px] uppercase tracking-widest font-bold">
+                    <i data-lucide="lock" class="w-4 h-4"></i> Criptografia SSL
+                </div>
+                <div class="flex items-center gap-2 text-[10px] uppercase tracking-widest font-bold">
+                    <i data-lucide="zap" class="w-4 h-4"></i> Entrega Instantânea
+                </div>
+            </div>
+            <p class="text-zinc-600 text-xs tracking-widest uppercase">
+                &copy; 2026 Código Psicológico. Todos os direitos reservados.
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
